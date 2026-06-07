@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+/* High Contrast Light Mode Global Styles */
+.light {
+  background-color: #ffffff !important;
+  color: #0c111d !important;
+}
+
+/* Page/Section level components */
+.light .min-h-screen,
+.light .bg-stone-955,
+.light .bg-stone-950 {
+  background-color: #f8fafc !important; /* Elegant light slate/blue contrast background */
+  color: #0f172a !important;
+}
+
+/* Header Specifics */
+.light header {
+  background-color: #ffffff !important;
+  border-bottom: 2px solid #0f172a !important;
+  color: #0f172a !important;
+}
+
+/* Card, Widgets, Panels & Dropdowns */
+.light .bg-stone-900,
+.light .bg-stone-955,
+.light .bg-stone-900\/40,
+.light .bg-stone-900\/85,
+.light .bg-stone-900\/90,
+.light .bg-stone-950\/40,
+.light .bg-stone-955\/40,
+.light .bg-stone-950\/25,
+.light .bg-stone-955\/25 {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #475569 !important; /* Strong high-contrast borders */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* Nested elements backgrounds */
+.light .bg-stone-955,
+.light .bg-stone-955\/40,
+.light .group.bg-stone-955 {
+  background-color: #f1f5f9 !important;
+  border-color: #64748b !important;
+}
+
+/* Inputs, Textareas, Select Dropdowns */
+.light input,
+.light select,
+.light textarea {
+  background-color: #ffffff !important;
+  color: #0c111d !important;
+  border: 1.5px solid #0f172a !important; /* Maximum high contrast */
+}
+
+.light input::placeholder {
+  color: #475569 !important;
+}
+
+/* Border styles overrides */
+.light .border-stone-850,
+.light .border-stone-800,
+.light .border-stone-850\/80,
+.light .border-stone-850\/50,
+.light .border-stone-850\/60,
+.light .border-stone-900,
+.light .border-stone-750 {
+  border-color: #475569 !important;
+}
+
+.light .border-dashed {
+  border-color: #0f172a !important;
+}
+
+/* Font Colors - Crucial for readability in light mode */
+.light .text-stone-50,
+.light .text-stone-100,
+.light .text-stone-150,
+.light .text-stone-200,
+.light .text-stone-250,
+.light .text-stone-300,
+.light .text-stone-350,
+.light .text-white {
+  color: #0f172a !important; /* Dark text for primary reading */
+}
+
+.light .text-stone-400,
+.light .text-stone-450,
+.light .text-stone-500,
+.light .text-stone-550,
+.light .text-stone-600 {
+  color: #334155 !important; /* High contrast dark secondary slate */
+}
+
+/* Accent texts */
+.light .text-amber-400,
+.light .text-amber-500 {
+  color: #854d0e !important; /* Dark warm amber/gold dye */
+}
+
+.light .text-rose-400,
+.light .text-rose-500 {
+  color: #be123c !important; /* Vibrant high contrast ruby red */
+}
+
+.light .text-purple-400 {
+  color: #5b21b6 !important;
+}
+
+.light .text-indigo-400 {
+  color: #3730a3 !important;
+}
+
+/* Buttons actions overrides */
+.light .bg-amber-500 {
+  background-color: #0f172a !important; /* Invert theme branding primary */
+  color: #ffffff !important;
+  border: 1px solid #0f172a !important;
+}
+.light .bg-amber-500:hover {
+  background-color: #334155 !important;
+}
+
+/* Keep critical buttons readable */
+.light .bg-rose-500 {
+  background-color: #e11d48 !important;
+  color: #ffffff !important;
+}
+.light .bg-rose-500:hover {
+  background-color: #be123c !important;
+}
+
+.light .bg-indigo-600 {
+  background-color: #4f46e5 !important;
+  color: #ffffff !important;
+}
+.light .bg-indigo-600:hover {
+  background-color: #4338ca !important;
+}
+
+.light .bg-emerald-600 {
+  background-color: #059669 !important;
+  color: #ffffff !important;
+}
+
+/* Navigation lists inactive headers */
+.light button.text-stone-350 {
+  color: #475569 !important;
+}
+.light button.text-stone-350:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+/* Search bar styling */
+.light .bg-stone-950\/40 {
+  background-color: #ffffff !important;
+}
+
+/* Companion panel styling */
+.light .fixed-companion, 
+.light .bg-stone-900\/80 {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border: 2px solid #0f172a !important;
+}
+
+/* Selection contrast */
+.light ::selection {
+  background-color: #fde047 !important;
+  color: #000000 !important;
+}

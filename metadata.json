@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Manga Explorer Tracker",
+  "description": "An immersive manga reading platform featuring dynamic chapter viewers, library trackers, statistics dashboard, and an AI manga storyboard storyboard generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
